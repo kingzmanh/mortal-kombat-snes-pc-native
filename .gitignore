@@ -1,0 +1,17 @@
+# the game's own data and anything derived from it never goes in the repo
+*.sfc
+*.smc
+*.srm
+gen/
+build/
+mk1.exe
+SDL2.dll
+settings.ini
+mk1.log
+installer/Output/
+res/dk_native.png
+__pycache__/
+*.bmp
+*.wav
+graphify-out/
+res/mk1_native.png
